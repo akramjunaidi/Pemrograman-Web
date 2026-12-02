@@ -2,10 +2,159 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=Pengumpulan%20Javascript%20-%20Halaman%20Informasi%20dan%20Formulir%20Dinamis/organisasi.html">
-    <title>LDMI Al-Fajr UIN Mataram</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Proyek Web — UKM LDMI Al-Fajr UIN Mataram</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0d5c3a, #117a4e);
+            color: #ffffff;
+            text-align: center;
+            padding: 48px 20px 42px;
+        }
+        header img {
+            height: 76px;
+            background: #ffffff;
+            padding: 8px 14px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+        header h1 { font-size: 1.85rem; margin-bottom: 8px; }
+        header p { color: #d1fae5; max-width: 680px; margin: 0 auto 24px; font-size: 1rem; }
+        .btn-utama {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #0d5c3a;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 13px 28px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        .btn-utama:hover { background-color: #e8f5e9; transform: translateY(-2px); }
+        main { max-width: 960px; margin: -22px auto 40px; padding: 0 20px; }
+        .kartu {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 26px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            border-top: 4px solid #0d5c3a;
+        }
+        .kartu h2 { color: #0d5c3a; font-size: 1.25rem; margin-bottom: 14px; }
+        .grid-tim {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 14px;
+        }
+        .anggota {
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-radius: 8px;
+            padding: 14px;
+        }
+        .anggota strong { color: #0d5c3a; display: block; font-size: 1.02rem; }
+        .anggota span { font-size: 0.88rem; color: #475569; }
+        .daftar-tahap { list-style: none; display: grid; gap: 10px; }
+        .daftar-tahap a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 13px 16px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        .daftar-tahap a:hover { border-color: #117a4e; background: #e8f5e9; color: #0d5c3a; }
+        .badge {
+            background: #0d5c3a;
+            color: #ffffff;
+            font-size: 0.78rem;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        footer { text-align: center; color: #64748b; font-size: 0.9rem; padding-bottom: 30px; }
+    </style>
 </head>
 <body>
-    <p>Mengarahkan ke halaman utama LDMI Al-Fajr... Jika tidak berpindah otomatis, <a href="Pengumpulan%20Javascript%20-%20Halaman%20Informasi%20dan%20Formulir%20Dinamis/organisasi.html">klik di sini</a>.</p>
+    <header>
+        <img src="Pengumpulan%20Javascript%20-%20Halaman%20Informasi%20dan%20Formulir%20Dinamis/logo.png" alt="Logo LDMI Al-Fajr">
+        <h1>Portal Website UKM LDMI Al-Fajr UIN Mataram</h1>
+        <p>Proyek Akhir Praktikum Pemrograman Web (Kelas A7) — Sistem Informasi Profil, Direktori 35 Pengurus, Katalog Kegiatan, dan Portal Layanan Kader.</p>
+        <a class="btn-utama" href="Pengumpulan%20Javascript%20-%20Halaman%20Informasi%20dan%20Formulir%20Dinamis/organisasi.html">
+            Buka Website Utama (Versi Final) &rarr;
+        </a>
+    </header>
+
+    <main>
+        <section class="kartu">
+            <h2>Tim Pengembang (Kelas A7 — Teknologi Informasi)</h2>
+            <div class="grid-tim">
+                <div class="anggota">
+                    <strong>Akram Junaidi (250306033)</strong>
+                    <span>Direktori 35 Pengurus &amp; Portal Layanan Bidang</span>
+                </div>
+                <div class="anggota">
+                    <strong>Alka Sanaya (250306047)</strong>
+                    <span>Profil Organisasi &amp; Open Recruitment Anggota</span>
+                </div>
+                <div class="anggota">
+                    <strong>Nayla Ghassani (250306055)</strong>
+                    <span>Katalog Kegiatan &amp; Penyetoran Karya Kader</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="kartu">
+            <h2>Arsip Evolusi 5 Tahap Pengembangan</h2>
+            <ul class="daftar-tahap">
+                <li>
+                    <a href="Pengumpulan%20HTML/Informasi%20Organisasi.html">
+                        <span>Tahap 1 — Struktur HTML Murni</span>
+                        <span class="badge">HTML</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="Pengumpulan%20CSS/Informasi%20Organisasi.html">
+                        <span>Tahap 2 — Penambahan Styling CSS Dasar</span>
+                        <span class="badge">CSS</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="Pengumpulan%20HTML+CSS/organisasi.html">
+                        <span>Tahap 3 — Integrasi Multi-Halaman &amp; Grid Responsif</span>
+                        <span class="badge">HTML + CSS</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="Pengumpulan%20Javascript%20-%20Halaman%20Informasi/organisasi.html">
+                        <span>Tahap 4 — Manipulasi DOM &amp; Live Search Informasi</span>
+                        <span class="badge">JS Informasi</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="Pengumpulan%20Javascript%20-%20Halaman%20Informasi%20dan%20Formulir%20Dinamis/organisasi.html">
+                        <span>Tahap 5 — Aplikasi Lengkap &amp; Formulir Dinamis (Final)</span>
+                        <span class="badge">Versi Final</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Kelompok LDMI Al-Fajr (Kelas A7) • UIN Mataram
+    </footer>
 </body>
 </html>
